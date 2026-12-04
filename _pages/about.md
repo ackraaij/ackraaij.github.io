@@ -9,9 +9,9 @@ profile:
   image: web-photo-2026-11.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p><a href="https://www.universiteitleiden.nl/en/locations/kamerlingh-onnes-building" target="_blank" rel="noopener">Kamerlingh Onnes Building</a>, room B2.03</p>
-    <p>Steenschuur 25</p>
-    <p>2311 ES Leiden</p>
+    <p><a href="https://www.universiteitleiden.nl/en/locations/spui-campus" target="_blank" rel="noopener">Spui Campus</a>, room 2A.28</p>
+    <p>Spui 5</p>
+    <p>2511 BL The Hague</p>
     <p>The Netherlands</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}" - set to false to include manually before work in progress
@@ -34,7 +34,7 @@ Previously, I completed my doctorate at the [University of Cologne](https://www.
 
 ## Work in Progress
 
-* **Waardoor verandert de ongelijkheid in marktinkomens? De rol van persoons- en huishoudkenmerken in de periode 1977-2024** (with Egbert Jongen and Heike Vethaak)
+* **Inkomensdynamiek en inkomensongelijkheid in Nederland, 1989–2024** (with Egbert L.W. Jongen and Heike T. Vethaak)
 
 * **Discrimination in Firing** (with Jan Kabátek, Sacha V. Kapoor, and Dinand Webbink)
 
